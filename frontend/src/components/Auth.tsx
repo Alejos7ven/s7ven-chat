@@ -99,7 +99,12 @@ export default function Auth() {
         </p>
         
         <div className="auth-footer">
-          <a href="https://github.com/Alejos7ven/react-chat" target="_blank" rel="noopener noreferrer" className="github-link">
+          <a 
+            href="https://github.com/Alejos7ven/s7ven-chat" 
+            target="_blank" 
+            rel="noopener noreferrer" 
+            className="github-link"
+          >
             <Code size={16} />
             View on GitHub
           </a>
