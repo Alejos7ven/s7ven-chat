@@ -1,0 +1,163 @@
+.chat-area {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background-image: radial-gradient(circle at center, #111 0%, #000 100%);
+  position: relative;
+}
+
+.chat-header {
+  padding: 20px 30px;
+  border-bottom: 1px solid var(--border-color);
+  background: rgba(10, 10, 10, 0.85);
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.back-btn {
+  background: transparent;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 5px;
+  border-radius: 5px;
+  transition: 0.2s ease;
+}
+
+.back-btn:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+@media (max-width: 768px) {
+  .back-btn {
+    display: flex;
+  }
+}
+
+.chat-header h3 {
+  margin: 0;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.chat-header .highlight {
+  color: white;
+  font-weight: 700;
+}
+
+.header-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.typing-indicator {
+  font-size: 12px;
+  color: var(--s7ven-blue);
+  font-style: italic;
+  margin-top: 2px;
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0% { opacity: 0.5; }
+  50% { opacity: 1; }
+  100% { opacity: 0.5; }
+}
+
+.messages-container {
+  flex: 1;
+  padding: 30px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.loading-msg {
+  text-align: center;
+  color: var(--text-secondary);
+}
+
+.message-wrapper {
+  display: flex;
+  width: 100%;
+}
+
+.message-wrapper.mine {
+  justify-content: flex-end;
+}
+
+.message-wrapper.theirs {
+  justify-content: flex-start;
+}
+
+.message.bubble {
+  max-width: 65%;
+  padding: 12px 18px;
+  border-radius: 18px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.message.bubble p {
+  margin: 0 0 5px 0;
+  line-height: 1.4;
+  word-wrap: break-word;
+}
+
+.time {
+  font-size: 10px;
+  align-self: flex-end;
+  opacity: 0.7;
+}
+
+.my-bubble {
+  background-color: var(--s7ven-blue);
+  color: white;
+  border-bottom-right-radius: 4px;
+}
+
+.their-bubble {
+  background-color: var(--bg-secondary);
+  color: var(--text-primary);
+  border: 1px solid var(--border-color);
+  border-bottom-left-radius: 4px;
+}
+
+.message-form-container {
+  padding: 20px 30px;
+  background: transparent;
+}
+
+.message-form {
+  display: flex;
+  gap: 10px;
+  padding: 10px;
+  border-radius: 30px;
+  background: rgba(26, 26, 26, 0.8);
+}
+
+.message-form input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  font-size: 16px;
+  padding: 0 15px;
+}
+
+.message-form input:focus {
+  outline: none;
+}
+
+.send-btn {
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  padding: 0;
+}
